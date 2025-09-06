@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Totorial</title>
+        <style>
+            .alert{
+            color: aqua;
+            background: green;
+            padding: 5px;
+}
+            </style>
+    </head>
+    <body>
+        <header>
+          <h1  id ="Heading">Welcome </h1>
+            <p> Hello </p>        
+        </header>
+        <p>How are you?</p>
+        <script>
+            let div = document.createElement('div');
+            div.id ="Paragraph";
+            div.className = "alert";
+            div.innerHTML = "<p>Congrats! You have created a div </p>";
+            document.body.append(div);
+
+            let heading = document.getElementById("heading");
+            heading.innerHTML ='&#128512;';
+
+            document.querySelector('header p').innerHTML ="<strong Good Job!</strong>";
+        </script>
+    </body>
+</html>
